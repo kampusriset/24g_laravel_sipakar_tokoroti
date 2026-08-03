@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+body{
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ===================================================
+   SMARTBAKERY PREMIUM UI
+=================================================== */
+
+body{
+    font-family:'Poppins',sans-serif;
+}
+
+/* Glass Card */
+.glass{
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.3);
+}
+
+/* Animasi Card */
+.glass{
+    transition:.35s;
+}
+
+.glass:hover{
+    transform:translateY(-5px);
+    box-shadow:0 30px 60px rgba(0,0,0,.25);
+}
+
+/* Input */
+input,
+select{
+
+    transition:.3s;
+
+}
+
+input:focus,
+select:focus{
+
+    transform:scale(1.01);
+
+}
+
+/* Button */
+
+button{
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* Google Button */
+
+.google-btn{
+
+    transition:.3s;
+
+}
+
+.google-btn:hover{
+
+    background:#fafafa;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+/* Logo */
+
+.logo{
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Fade */
+
+.fade{
+
+animation:fade .8s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:640px){
+
+.glass{
+
+padding:25px;
+
+}
+
+h1{
+
+font-size:34px;
+
+}
+
+}
