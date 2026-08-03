@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *.log
 .DS_Store
 .env
@@ -25,3 +26,58 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+=======
+# Laravel
+/vendor/
+/node_modules/
+
+.env
+.env.backup
+.env.production
+
+# Logs
+*.log
+npm-debug.log
+yarn-error.log
+
+# Storage
+/storage/*.key
+/storage/pail
+
+# Public
+/public/build
+/public/hot
+/public/storage
+
+# IDE
+.idea
+.vscode
+/.cursor/
+/.codex
+/.nova
+/.phpactor.json
+/.zed
+
+# PHP
+.phpunit.result.cache
+/phpunit.cache
+_ide_helper.php
+auth.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Laravel old versions
+bootstrap/compiled.php
+app/storage/
+
+# Homestead
+Homestead.yaml
+Homestead.json
+/.vagrant
+
+# Other
+public_html/storage
+public_html/hot
+>>>>>>> 410e028b6d7c4dfba29007d98e4afc88e628ab4e
