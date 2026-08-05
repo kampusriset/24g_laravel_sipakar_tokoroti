@@ -1,4 +1,10 @@
 # 🥖 Smart Bakery
+## Kelompok Gaje
+
+### Anggota Kelompok
+1. Arianto Muhaddzib Nashir (2413010688)
+2. Galih Dwi Ariyanto (2413010694)
+3. Jeremy Theodorus Meilano (2413010705)
 
 ## Sistem Kasir Toko Roti Berbasis Laravel
 
